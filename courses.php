@@ -6,7 +6,7 @@
 	<li>COSC-223 Probability and Computing (Fall'24)</li>
 	<li>COSC-254 Data Mining (Spring'25, Spring'21, Spring'19)</li>
 	<li>COSC-257 Databases (Fall'23, Fall'19)</li>
-	<li>COSC-351 Information Theory (Spring'23)</li>
+	<li>COSC-351 Information Theory (Spring'27, Spring'23)</li>
 	<li>COSC-355 Network Science (Fall'25, Fall'22, Spring'20)</li>
   <li>COSC-401 Theoretical Foundations of Computer Science (Spring'25)</li>
 	<li>COSC-111 Intro to CS 1 (almost every semester)</li>
