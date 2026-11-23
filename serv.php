@@ -8,6 +8,7 @@
 		PKDD'19&mdash;26)</p>
 		<p class="notop">VLDB Journal (editorial board, 2025-)</p>
 		<h3>Organizing Committees</h3>
+		<p class="notop">2027: ACM KDD'27 (Research Track PC Co-chair)</p>
 		<p class="notop">2026: SIAM SDM'26 (General Co-chair), ACM KDD'26 (PhD
 			consortium Co-chair)</p>
 		<p class="notop">2025: ACM CIKM'25, (Tutorial Co-chair), SIAM SDM'25
